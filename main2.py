@@ -68,6 +68,8 @@ class App:
     def montar_interface(self):
         tk.Label(self.janela, text="Bem vindo ao Software Vetorial!",
                  font=("Calibri", 20)).pack(pady=(8, 0))
+        tk.Label(self.janela, text="Trabalho 2: Soma da Área de Triângulos",
+                 font=("Calibri", 18)).pack(pady=(0, 0))
         tk.Label(self.janela, text=AUTORES, font=("Calibri", 10)).pack()
 
         corpo = tk.Frame(self.janela)
