@@ -1,5 +1,6 @@
 # Softwares Álgebra Linear
 Softwares desenvolvidos para a disciplina de Álgebra Linear na faculdade.
+Alunos: Gabriel Braga, João Paulo Dias, Jean Kaio, Kairo Nogueira e Samuel Ícaro.
 
 ## Como executar
 
