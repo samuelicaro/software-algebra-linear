@@ -23,7 +23,9 @@ Em seguida instale as dependências que estão listadas nos arquivos `poetry.loc
 - Transformação múltiplas
 - Reversão de transformação
 
-<img src="/imagens_exemplos/trabalho1.PNG" alt="Imagem do Trabalho 1" title="Interface do Software 1" width="100" height="100" />
+<p align="center">
+  <img src="/imagens_exemplos/trabalho1.PNG" alt="Imagem do Trabalho 1" title="Interface do Software 1" width="600" height="600" />
+</p>
 
 ## Trabalho 2: Software de Soma das Áreas de Triângulos
 ```
@@ -33,7 +35,9 @@ Em seguida instale as dependências que estão listadas nos arquivos `poetry.loc
 - Insira as coordenadas de cada triângulo.
 - Mostra os triângulos e informa a área total (somatória das áreas dos triângulos).
 
-<img src="/imagens_exemplos/trabalho2.PNG" alt="Imagem do Trabalho 2" title="Interface do Software 2" width="100" height="100" />
+<p align="center">
+  <img src="/imagens_exemplos/trabalho2.PNG" alt="Imagem do Trabalho 2" title="Interface do Software 2" width="600" height="600" />
+</p>
 
 ## Trabalho 3: Software de Regressões
 ```
@@ -54,4 +58,6 @@ Em seguida instale as dependências que estão listadas nos arquivos `poetry.loc
   - Ex: f(x) = a.ebx
 - Permite utilizar o modelo encontrado.
 
-<img src="/imagens_exemplos/trabalho3.PNG" alt="Imagem do Trabalho 3" title="Interface do Software 3" width="100" height="100" />
+<p align="center">
+  <img src="/imagens_exemplos/trabalho3.PNG" alt="Imagem do Trabalho 3" title="Interface do Software 3" width="600" height="600" />
+</p>
