@@ -23,7 +23,7 @@ Em seguida instale as dependências que estão listadas nos arquivos `poetry.loc
 - Transformação múltiplas
 - Reversão de transformação
 
-![Imagem do Trabalho 1](/imagens_exemplos/trabalho1.PNG "Interface do Software 1.")
+<img src="/imagens_exemplos/trabalho1.PNG" alt="Imagem do Trabalho 1" title="Interface do Software 1" width="100" height="100" />
 
 ## Trabalho 2: Software de Soma das Áreas de Triângulos
 ```
@@ -33,9 +33,9 @@ Em seguida instale as dependências que estão listadas nos arquivos `poetry.loc
 - Insira as coordenadas de cada triângulo.
 - Mostra os triângulos e informa a área total (somatória das áreas dos triângulos).
 
-![Imagem do Trabalho 2](/imagens_exemplos/trabalho2.PNG "Interface do Software 2.")
+<img src="/imagens_exemplos/trabalho2.PNG" alt="Imagem do Trabalho 2" title="Interface do Software 2" width="100" height="100" />
 
-## Trabalho 2: Software de Soma das Áreas de Triângulos
+## Trabalho 3: Software de Regressões
 ```
 > poetry run python3 main3.py
 ```
@@ -54,4 +54,4 @@ Em seguida instale as dependências que estão listadas nos arquivos `poetry.loc
   - Ex: f(x) = a.ebx
 - Permite utilizar o modelo encontrado.
 
-![Imagem do Trabalho 3](/imagens_exemplos/trabalho3.PNG "Interface do Software 3.")
+<img src="/imagens_exemplos/trabalho3.PNG" alt="Imagem do Trabalho 3" title="Interface do Software 3" width="100" height="100" />
